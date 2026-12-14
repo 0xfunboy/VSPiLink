@@ -1,6 +1,8 @@
 # VSPiLink — ChatGPT Workspace Bridge for VS Code
 
-> **From chat to code, on your machine.**
+> Connect ChatGPT to the VS Code workspace you choose, or work directly with a local Pi agent.
+
+[Choose a mode](#choose-a-mode) · [Install](#install) · [Security first](#security-first) · [Changes from PiLink](docs/UPSTREAM_LINEAGE.md)
 
 <p align="center">
   <img src="docs/assets/brand/vspilink-hero.webp" width="1200" alt="VSPiLink connecting ChatGPT to a local VS Code workspace through OAuth and MCP">
